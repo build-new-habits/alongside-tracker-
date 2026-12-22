@@ -1,5 +1,5 @@
 {
-  "version": "22 Dec 2026 v3",
+  "version": "22 Dec 2026 v4",
   "updated": "2026-12-22",
   "done": {
     "biz-ico-policy.3": "2026-12-22",
@@ -15,7 +15,9 @@
     "biz-phone.4": "2026-12-21",
     "biz-phone.5": "2026-12-21",
     "biz-starling.1": "2026-12-22",
+    "biz-starling.2": "2026-12-22",
     "biz-starling.3": "2026-12-22",
+    "biz-starling.4": "2026-12-22",
     "biz-starling.5": "2026-12-22",
     "built-account.1": "2026-12-19",
     "built-android.1": "2026-12-12",
