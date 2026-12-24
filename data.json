@@ -1,8 +1,11 @@
 {
-  "version": "24 Dec 2026 v12",
+  "version": "24 Dec 2026 v13",
   "updated": "2026-12-24",
   "done": {
     "biz-hmrc.1": "2026-12-23",
+    "biz-hmrc.3": "2026-12-24",
+    "biz-hmrc.4": "2026-12-24",
+    "biz-hmrc.5": "2026-12-24",
     "biz-ico-policy.1": "2026-12-23",
     "biz-ico-policy.2": "2026-12-23",
     "biz-ico-policy.3": "2026-12-22",
@@ -59,6 +62,7 @@
     "play-listing.1": "2026-12-21",
     "play-type.1": "2026-12-24",
     "play-type.2": "2026-12-24",
+    "play-type.3": "2026-12-24",
     "play-type.5": "2026-12-24",
     "safe-mhra.1": "2026-12-18",
     "safe-mhra.2": "2026-12-18",
